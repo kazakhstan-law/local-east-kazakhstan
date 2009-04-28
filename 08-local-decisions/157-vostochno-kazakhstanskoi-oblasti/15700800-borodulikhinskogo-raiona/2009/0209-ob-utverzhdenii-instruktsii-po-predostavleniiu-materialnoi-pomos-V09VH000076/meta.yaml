@@ -17,9 +17,10 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2009-04-28
+  languages:
+  - kaz
 version_date:
-  kaz: 2009-02-09
-  rus: 2009-02-09
+  kaz: 2009-04-28
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/44179/kaz/09.02.2009
-  rus: https://zan.gov.kz/client/#!/doc/44179/rus/09.02.2009
+  kaz: https://zan.gov.kz/client/#!/doc/44179/kaz/28.04.2009
