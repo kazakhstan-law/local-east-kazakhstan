@@ -45,17 +45,24 @@ versions:
   cause:
     code: '230622'
     key: G26VL00464M
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233367'
+    key: G26VL00032M
 version_date:
-  kaz: 2026-09-28
-  rus: 2026-09-28
+  kaz: 2026-12-14
+  rus: 2026-12-14
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/219728/kaz/28.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/219728/rus/28.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/219728/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/219728/rus/14.12.2026
 caused_by:
-  code: '230622'
-  key: G26VL00464M
-  requisite: Решение маслихата района Алтай Восточно-Казахстанской области от 28 сентября 2026 года № 46/4-VIII
+  code: '233367'
+  key: G26VL00032M
+  requisite: Решение маслихата района Алтай Восточно-Казахстанской области от 14 декабря 2026 года № 3/2–IX
   title:
     rus: О внесении изменения в решение маслихата района Алтай от 19 декабря 2025 года № 37/3-VIII «О районном бюджете района Алтай на 2026-2028 годы»
     kaz: «2026-2028 жылдарға арналған Алтай ауданының аудандық бюджеті туралы» Алтай ауданының мәслихатының 2025 жылғы 19 желтоқсандағы № 37/3-VIII шешіміне өзгеріс енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/230622/rus
+  link: https://zan.gov.kz/client/#!/doc/233367/rus
