@@ -31,17 +31,24 @@ versions:
   cause:
     code: '230744'
     key: G26VL00473M
+- date: 2026-12-15
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233441'
+    key: G26VL00043M
 version_date:
-  kaz: 2026-09-29
-  rus: 2026-09-29
+  kaz: 2026-12-15
+  rus: 2026-12-15
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/220058/kaz/29.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/220058/rus/29.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/220058/kaz/15.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/220058/rus/15.12.2026
 caused_by:
-  code: '230744'
-  key: G26VL00473M
-  requisite: Решение маслихата района Алтай Восточно-Казахстанской области от 29 сентября 2026 года № 47/3-VIII
+  code: '233441'
+  key: G26VL00043M
+  requisite: Решение маслихата района Алтай Восточно-Казахстанской области от 15 декабря 2026 года № 4/3-IX
   title:
     rus: О внесении изменений в решение маслихата района Алтай от 23 декабря 2025 года № 38/6-VIII «О бюджете города Серебрянска на 2026-2028 годы»
     kaz: Алтай ауданының мәслихатының 2025 жылғы 23 желтоқсандағы № 38/6-VIII «2026-2028 жылдарға арналған Серебрянск қаласының бюджеті туралы» шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/230744/rus
+  link: https://zan.gov.kz/client/#!/doc/233441/rus
