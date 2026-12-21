@@ -52,17 +52,24 @@ versions:
   cause:
     code: '230792'
     key: G26VT03510M
+- date: 2026-12-21
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233991'
+    key: G26VT00034M
 version_date:
-  kaz: 2026-09-29
-  rus: 2026-09-29
+  kaz: 2026-12-21
+  rus: 2026-12-21
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/219445/kaz/29.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/219445/rus/29.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/219445/kaz/21.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/219445/rus/21.12.2026
 caused_by:
-  code: '230792'
-  key: G26VT03510M
-  requisite: Решение маслихата района Самар Восточно-Казахстанской области от 29 сентября 2026 года № 35-10/VIIІ
+  code: '233991'
+  key: G26VT00034M
+  requisite: Решение маслихата района Самар Восточно-Казахстанской области от 21 декабря 2026 года № 3-4/IX
   title:
     rus: О внесении изменений в решение маслихата района Самар от 18 декабря 2025 года № 26-2/VIII «О районном бюджете района Самар на 2026-2028 годы»
     kaz: Самар ауданы мәслихатының 2025 жылғы 18 желтоқсандағы № 26-2/VIII «2026-2028 жылдарға арналған Самар ауданының аудандық бюджеті туралы» шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/230792/rus
+  link: https://zan.gov.kz/client/#!/doc/233991/rus
