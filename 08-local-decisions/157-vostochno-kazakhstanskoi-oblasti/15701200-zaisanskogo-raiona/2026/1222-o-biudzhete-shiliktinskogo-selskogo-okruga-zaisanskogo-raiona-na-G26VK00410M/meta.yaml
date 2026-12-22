@@ -1,0 +1,25 @@
+key: G26VK00410M
+akn: /akn/kz/act/2026-12-22/G26VK00410M
+act_code: '234390'
+requisite: Решение Зайсанского районного маслихата Восточно-Казахстанской области от 22 декабря 2026 года № 4/10-IX
+title:
+  rus: О бюджете Шиликтинского сельского округа Зайсанского района на 2027-2029 годы
+  kaz: 2027-2029  жылдарға арналған Зайсан ауданы Шілікті ауылдық округінің бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-22
+in_force_from: 2027-01-01
+approved_by:
+- '157012000002'
+versions:
+- date: 2026-12-22
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-22
+  rus: 2026-12-22
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234390/kaz/22.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234390/rus/22.12.2026

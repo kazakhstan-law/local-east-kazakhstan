@@ -1,0 +1,25 @@
+key: G26VL00062M
+akn: /akn/kz/act/2026-12-22/G26VL00062M
+act_code: '234850'
+requisite: Решение маслихата района Алтай Восточно-Казахстанской области от 22 декабря 2026 года № 6/2-ІХ
+title:
+  rus: О бюджете города Алтай на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған Алтай қаласының бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-22
+in_force_from: 2027-01-01
+approved_by:
+- '157013000002'
+versions:
+- date: 2026-12-22
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-22
+  rus: 2026-12-22
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234850/kaz/22.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234850/rus/22.12.2026
